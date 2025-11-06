@@ -1,0 +1,130 @@
+/* 🌈 Police et fond */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* 🌟 Carte produit moderne */
+.modern-card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.modern-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ✅ Badge */
+.badge-modern {
+  font-size: 0.9rem;
+  background-color: #28a745 !important;
+  padding: 0.4em 0.8em;
+  border-radius: 50px;
+}
+
+/* 🛒 Bouton moderne */
+.modern-button {
+  background: linear-gradient(90deg, #007bff, #00b4d8);
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.modern-button:hover {
+  background: linear-gradient(90deg, #00b4d8, #007bff);
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+/* 👋 Zone de salutation */
+.condition {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.greeting {
+  font-size: 1.8rem;
+  color: #222;
+  font-weight: 600;
+}
+
+
+
+/* 🧊 Image de salutation */
+.avatar-img {
+  width: 280px;
+  margin-top: 15px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.avatar-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .greeting {
+    font-size: 1.4rem;
+  }
+
+  .avatar-img {
+    width: 220px;
+  }
+}
+/* 🖼️ Image stylée avec effet néon et halo */
+.photo-wrapper {
+  display: inline-block;
+  position: relative;
+  padding: 10px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #00b4d8, #007bff);
+  box-shadow: 0 0 25px rgba(0, 123, 255, 0.4);
+}
+
+.avatar-styled {
+  width: 280px;
+  border-radius: 15px;
+  transition: all 0.4s ease;
+  display: block;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  filter: brightness(1.05) contrast(1.05);
+}
+
+/* ✨ Effet de survol */
+.avatar-styled:hover {
+  transform: scale(1.06) rotate(1deg);
+  box-shadow: 0 15px 40px rgba(0, 123, 255, 0.5);
+  filter: brightness(1.2) saturate(1.2);
+}
+.product-image-wrapper {
+  width: 100%;
+  background: linear-gradient(145deg, #e0eafc, #cfdef3);
+  padding: 15px;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
